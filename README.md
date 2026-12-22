@@ -59,3 +59,5 @@ java -cp "target\classes;$env:USERPROFILE\.m2\repository\org\postgresql\postgres
 
 *(Peminjam baru juga dapat mendaftar melalui tombol **Registrasi Peminjam** pada halaman Login.)*
 
+# SIPRAKA-Sistem-Informasi-Peminjaman-Sarana-Kampus
+SIPRAKA (Sistem Informasi Peminjaman Sarana Kampus) adalah aplikasi desktop berbasis Java Swing dan PostgreSQL untuk mengelola inventaris, pengajuan peminjaman, persetujuan, serta pengembalian sarana kampus.
